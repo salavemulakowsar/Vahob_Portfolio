@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Vahob Salivemula | APM Engineer & System Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div id="cursor-glow"></div>
+
+<!-- ── NAVBAR ── -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">VS<span class="dot">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero"       class="nav-a">Home</a></li>
+      <li><a href="#about"      class="nav-a">About</a></li>
+      <li><a href="#skills"     class="nav-a">Skills</a></li>
+      <li><a href="#experience" class="nav-a">Experience</a></li>
+      <li><a href="#dashboard"  class="nav-a">Dashboard</a></li>
+      <li><a href="#reactions"  class="nav-a">React</a></li>
+      <li><a href="#feedback"   class="nav-a">Feedback</a></li>
+      <li><a href="#contact"    class="nav-a">Contact</a></li>
+    </ul>
+    <a href="http://www.linkedin.com/in/vahobsalivemula" target="_blank" class="nav-linkedin">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      LinkedIn
+    </a>
+    <button class="theme-toggle" id="themeToggle" title="Toggle theme"><span class="theme-icon">☀️</span></button>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <button class="burger" id="burger">&#9776;</button>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <canvas id="particleCanvas"></canvas>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="pulse-dot"></span> Open to Opportunities</div>
+    <h1 class="hero-name">
+      <span class="line1">Vahob</span>
+      <span class="line2 gradient-text">Salivemula</span>
+    </h1>
+    <div class="hero-roles"><span id="typed-text"></span><span class="cursor-blink">|</span></div>
+    <p class="hero-sub">Engineering 24/7 full-stack visibility · 99.9% Uptime · 20% Incident Reduction · 40% MTTA Improvement</p>
+    <div class="hero-btns">
+      <a href="#dashboard" class="btn-primary glow-btn"><span>⚡ Live Dashboard</span></a>
+      <a href="http://www.linkedin.com/in/vahobsalivemula" target="_blank" class="btn-linkedin-hero">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        Connect on LinkedIn
+      </a>
+      <a href="#experience" class="btn-ghost">View Experience →</a>
+    </div>
+    <div class="hero-kpis">
+      <div class="hkpi"><span class="hkpi-num" data-target="99.9" data-suffix="%">0</span><small>Uptime</small></div>
+      <div class="hkpi-div"></div>
+      <div class="hkpi"><span class="hkpi-num" data-target="20" data-suffix="%">0</span><small>Incident Reduction</small></div>
+      <div class="hkpi-div"></div>
+      <div class="hkpi"><span class="hkpi-num" data-target="40" data-suffix="%">0</span><small>MTTA Improvement</small></div>
+      <div class="hkpi-div"></div>
+      <div class="hkpi"><span class="hkpi-num" data-target="4" data-suffix="+">0</span><small>Years Exp.</small></div>
+    </div>
+  </div>
+  <div class="hero-scroll"><div class="scroll-line"></div><span>scroll</span></div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="container">
+    <div class="sec-label">WHO I AM</div>
+    <h2 class="sec-title">The Engineer Behind <span class="gradient-text">Zero Downtime</span></h2>
+    <div class="about-grid">
+      <div class="about-card glass-card reveal">
+        <div class="photo-wrap">
+          <div class="avatar-ring-outer"></div>
+          <img src="vahob.jpg" alt="Vahob Salivemula" class="profile-photo"/>
+        </div>
+        <h3 class="about-name">Vahob Salivemula</h3>
+        <p class="about-role">APM Tool Administrator &amp; System Engineer</p>
+        <div class="about-details">
+          <div class="ad-row"><span class="ad-icon">🏢</span><span>TCS – Bangalore</span></div>
+          <div class="ad-row"><span class="ad-icon">📍</span><span>India</span></div>
+          <div class="ad-row"><span class="ad-icon">✉️</span><span>vahob.monitor@gmail.com</span></div>
+          <div class="ad-row"><span class="ad-icon">📞</span><span>+91 7989419983</span></div>
+          <div class="ad-row"><span class="ad-icon">🎓</span><span>B.Tech ECE – Annamacharya University</span></div>
+          <div class="ad-row"><span class="ad-icon">🔗</span><a href="http://www.linkedin.com/in/vahobsalivemula" target="_blank" class="ad-link">LinkedIn Profile</a></div>
+        </div>
+        <div class="about-langs">
+          <h5>Languages</h5>
+          <div class="pill-row">
+            <span class="pill">English</span><span class="pill">Hindi</span>
+            <span class="pill">Urdu</span><span class="pill">Telugu</span>
+          </div>
+        </div>
+        <div class="about-btns">
+          <a href="http://www.linkedin.com/in/vahobsalivemula" target="_blank" class="btn-linkedin">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+          <a href="Vahob_Portfolio_Download.zip" download class="btn-download">⬇ Download Portfolio</a>
+        </div>
+      </div>
+
+      <div class="about-text reveal">
+        <p class="about-p big">APM Tool Administrator and System Engineer specialized in <strong>full-stack visibility</strong> and <strong>automated incident response</strong>.</p>
+        <p class="about-p">Proficient in AppDynamics and Grafana. Currently architecting monitoring ecosystems at <strong>TCS</strong> by managing end-to-end onboarding for enterprise applications, achieving a <strong>20% reduction in production incidents</strong>.</p>
+        <p class="about-p">Expert in automating incident workflows through <strong>PagerDuty integrations</strong>, improving MTTA by <strong>40%</strong>. Passionate about building systems that see everything before problems reach end users.</p>
+        <div class="about-highlights">
+          <div class="hl-card"><div class="hl-icon">📉</div><div><strong>20%</strong><br><small>Incident Reduction</small></div></div>
+          <div class="hl-card"><div class="hl-icon">⚡</div><div><strong>40%</strong><br><small>MTTA Improvement</small></div></div>
+          <div class="hl-card"><div class="hl-icon">🟢</div><div><strong>99.9%</strong><br><small>Monitoring Uptime</small></div></div>
+          <div class="hl-card"><div class="hl-icon">🚀</div><div><strong>20%</strong><br><small>Faster Deployment</small></div></div>
+        </div>
+        <div class="soft-section">
+          <h5>Interpersonal Skills</h5>
+          <div class="pill-row">
+            <span class="pill">🚀 Proactiveness</span>
+            <span class="pill">⏱ Time Management</span>
+            <span class="pill">🧠 Decision Making</span>
+            <span class="pill">🤝 Collaborative</span>
+            <span class="pill">⚡ Enthusiastic</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SKILLS ── -->
+<section id="skills">
+  <div class="container">
+    <div class="sec-label">EXPERTISE</div>
+    <h2 class="sec-title">Technical <span class="gradient-text">Arsenal</span></h2>
+    <div class="skills-tabs">
+      <button class="tab-btn active" data-tab="apm">APM &amp; Visualization</button>
+      <button class="tab-btn" data-tab="tools">Tools &amp; Frameworks</button>
+      <button class="tab-btn" data-tab="prog">Programming</button>
+      <button class="tab-btn" data-tab="domain">Domain</button>
+    </div>
+    <div class="tab-pane active" id="tab-apm">
+      <div class="skill-grid">
+        <div class="skill-card glass-card reveal"><div class="sk-icon">📊</div><h4>AppDynamics</h4><div class="sk-bar"><div class="sk-fill" style="--w:95%"></div></div><span class="sk-pct">95%</span><p class="sk-desc">End-to-end APM, business transactions, flow maps, baselining</p></div>
+        <div class="skill-card glass-card reveal"><div class="sk-icon">📈</div><h4>Grafana</h4><div class="sk-bar"><div class="sk-fill" style="--w:90%"></div></div><span class="sk-pct">90%</span><p class="sk-desc">Custom dashboards, multi-source alerting, real-time panels</p></div>
+        <div class="skill-card glass-card reveal"><div class="sk-icon">🚨</div><h4>PagerDuty</h4><div class="sk-bar"><div class="sk-fill" style="--w:88%"></div></div><span class="sk-pct">88%</span><p class="sk-desc">Event intelligence, on-call scheduling, incident automation</p></div>
+        <div class="skill-card glass-card reveal"><div class="sk-icon">📡</div><h4>Real-Time Health Metrics</h4><div class="sk-bar"><div class="sk-fill" style="--w:92%"></div></div><span class="sk-pct">92%</span><p class="sk-desc">Infrastructure, application &amp; network layer monitoring</p></div>
+      </div>
+    </div>
+    <div class="tab-pane" id="tab-tools">
+      <div class="skill-grid">
+        <div class="skill-card glass-card reveal"><div class="sk-icon">📋</div><h4>Jira</h4><div class="sk-bar"><div class="sk-fill" style="--w:85%"></div></div><span class="sk-pct">85%</span></div>
+        <div class="skill-card glass-card reveal"><div class="sk-icon">🤖</div><h4>Selenium</h4><div class="sk-bar"><div class="sk-fill" style="--w:80%"></div></div><span class="sk-pct">80%</span><p class="sk-desc">Page Object Model, automated test suites</p></div>
+        <div class="skill-card glass-card reveal"><div class="sk-icon">🔄</div><h4>CI/CD Pipelines</h4><div class="sk-bar"><div class="sk-fill" style="--w:78%"></div></div><span class="sk-pct">78%</span><p class="sk-desc">Automated integration into deployment pipelines</p></div>
+      </div>
+    </div>
+    <div class="tab-pane" id="tab-prog">
+      <div class="skill-grid">
+        <div class="skill-card glass-card reveal"><div class="sk-icon">☕</div><h4>Java</h4><div class="sk-bar"><div class="sk-fill" style="--w:80%"></div></div><span class="sk-pct">80%</span></div>
+        <div class="skill-card glass-card reveal"><div class="sk-icon">💻</div><h4>C</h4><div class="sk-bar"><div class="sk-fill" style="--w:72%"></div></div><span class="sk-pct">72%</span></div>
+        <div class="skill-card glass-card reveal"><div class="sk-icon">🤖</div><h4>Generative AI Scripting</h4><div class="sk-bar"><div class="sk-fill" style="--w:75%"></div></div><span class="sk-pct">75%</span><p class="sk-desc">AI-accelerated scripting workflows</p></div>
+      </div>
+    </div>
+    <div class="tab-pane" id="tab-domain">
+      <div class="skill-grid">
+        <div class="skill-card glass-card reveal"><div class="sk-icon">🔔</div><h4>Alert &amp; Incident Management</h4><div class="sk-bar"><div class="sk-fill" style="--w:93%"></div></div><span class="sk-pct">93%</span></div>
+        <div class="skill-card glass-card reveal"><div class="sk-icon">🌐</div><h4>Full-Stack Visibility</h4><div class="sk-bar"><div class="sk-fill" style="--w:91%"></div></div><span class="sk-pct">91%</span></div>
+        <div class="skill-card glass-card reveal"><div class="sk-icon">🖥️</div><h4>Infrastructure Monitoring</h4><div class="sk-bar"><div class="sk-fill" style="--w:90%"></div></div><span class="sk-pct">90%</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── EXPERIENCE ── -->
+<section id="experience">
+  <div class="container">
+    <div class="sec-label">CAREER</div>
+    <h2 class="sec-title">Professional <span class="gradient-text">Journey</span></h2>
+    <div class="timeline">
+
+      <!-- TCS -->
+      <div class="tl-item tl-right reveal">
+        <div class="tl-node active-node"><div class="tl-ring"></div></div>
+        <div class="tl-card glass-card">
+          <div class="tl-top">
+            <div class="tl-badge tcs">TCS</div>
+            <div><h3>System Engineer</h3><p class="tl-co">Tata Consultancy Services – Bangalore</p></div>
+            <span class="tl-current">Current</span>
+          </div>
+          <p class="tl-date">📅 February 2023 – Present</p>
+          <div class="tl-tags"><span>AppDynamics</span><span>Grafana</span><span>PagerDuty</span><span>Full-Stack Monitoring</span></div>
+          <p class="tl-brief">Architecting monitoring ecosystems for enterprise applications, ensuring 24/7 full-stack visibility.</p>
+          <div class="tl-accordion">
+            <div class="tl-acc-body hidden">
+              <div class="tl-section">
+                <h5>📋 Roles &amp; Responsibilities</h5>
+                <ul>
+                  <li>Optimized application reliability via end-to-end onboarding using AppDynamics — <strong>20% incident reduction</strong>.</li>
+                  <li>Engineered <strong>24/7 full-stack visibility</strong> for enterprise applications, achieving <strong>99.9% uptime</strong>.</li>
+                  <li>Designed comprehensive Grafana dashboards for Application, Infrastructure &amp; Network health metrics.</li>
+                  <li>Optimized website/internal application performance by <strong>10%</strong> using AppDynamics bottleneck analysis.</li>
+                  <li>Implemented proactive monitoring — identifying front-end latencies before end-user impact.</li>
+                  <li>Streamlined AppDynamics integration, cutting deployment and configuration time by <strong>20%</strong>.</li>
+                  <li>Conducted KT sessions empowering dev teams on alerting logic and monitoring best practices.</li>
+                  <li>Delivered weekly/monthly audits identifying long-term problem trends and production defect patterns.</li>
+                </ul>
+              </div>
+            </div>
+            <button class="tl-toggle-btn">View Full Details ↓</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cignity -->
+      <div class="tl-item tl-left reveal">
+        <div class="tl-node"><div class="tl-ring"></div></div>
+        <div class="tl-card glass-card">
+          <div class="tl-top">
+            <div class="tl-badge cig">CIG</div>
+            <div><h3>Software Engineer</h3><p class="tl-co">Cignity Technologies – Hyderabad</p></div>
+          </div>
+          <p class="tl-date">📅 June 2021 – January 2023</p>
+          <div class="tl-tags"><span>Selenium</span><span>Java</span><span>CI/CD</span><span>Agile</span></div>
+          <p class="tl-brief">Managed full testing lifecycle in Agile environments, delivering zero critical defects in production.</p>
+          <div class="tl-accordion">
+            <div class="tl-acc-body hidden">
+              <div class="tl-section">
+                <h5>📋 Key Contributions</h5>
+                <ul>
+                  <li>Managed full testing lifecycle from requirements to defect triaging in Agile environments.</li>
+                  <li>Delivered production releases consistently with <strong>zero critical defects</strong> through rigorous functional, integration &amp; regression testing.</li>
+                  <li>Designed scalable Page Object Model frameworks using Selenium and Java — achieving <strong>70%+ test coverage</strong>.</li>
+                  <li>Achieved <strong>40% reduction</strong> in execution time by integrating automated suites into CI/CD pipelines.</li>
+                  <li>Leveraged Generative AI to accelerate scripting workflows.</li>
+                </ul>
+              </div>
+            </div>
+            <button class="tl-toggle-btn">View Full Details ↓</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="tl-item tl-right reveal">
+        <div class="tl-node edu-node"><div class="tl-ring"></div></div>
+        <div class="tl-card glass-card">
+          <div class="tl-top">
+            <div class="tl-badge edu">B.Tech</div>
+            <div><h3>Bachelor of Technology – ECE</h3><p class="tl-co">Annamacharya University, Rajampet</p></div>
+          </div>
+          <p class="tl-date">📅 June 2016 – April 2020</p>
+          <div class="tl-tags"><span>Electronics</span><span>Communication Engineering</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item tl-left reveal">
+        <div class="tl-node edu-node"><div class="tl-ring"></div></div>
+        <div class="tl-card glass-card">
+          <div class="tl-top">
+            <div class="tl-badge dip">INT</div>
+            <div><h3>Intermediate</h3><p class="tl-co">Sri Chaithanya Boys Junior College, Vijayawada</p></div>
+          </div>
+          <p class="tl-date">📅 June 2014 – April 2016</p>
+          <div class="tl-tags"><span>Science</span><span>Mathematics</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── LIVE APM DASHBOARD ── -->
+<section id="dashboard">
+  <div class="container">
+    <div class="sec-label">LIVE APM DEMO</div>
+    <h2 class="sec-title">Real-Time Monitoring <span class="gradient-text">Dashboard</span></h2>
+    <p class="sec-sub">Interactive simulation of the AppDynamics &amp; Grafana dashboards I design and manage daily at TCS</p>
+    <div class="dash-controls">
+      <div class="dash-env-tabs">
+        <button class="env-btn active" data-env="prod">Production</button>
+        <button class="env-btn" data-env="stage">Staging</button>
+        <button class="env-btn" data-env="dev">Development</button>
+      </div>
+      <div class="dash-actions">
+        <button class="dash-action-btn" id="injectIncident">🔥 Inject Incident</button>
+        <button class="dash-action-btn" id="resolveAll">✅ Resolve All</button>
+        <div class="live-indicator"><span class="live-dot"></span> LIVE</div>
+      </div>
+    </div>
+    <div class="kpi-row">
+      <div class="kpi-card glass-card" id="kpi-uptime"><div class="kpi-ico">🟢</div><div class="kpi-body"><small>System Uptime</small><div class="kpi-val" id="uptime-val">99.9%</div><div class="kpi-trend good">↑ Nominal</div></div><div class="kpi-sparkline-wrap"><canvas id="sp1" width="80" height="30"></canvas></div></div>
+      <div class="kpi-card glass-card" id="kpi-rt"><div class="kpi-ico">⚡</div><div class="kpi-body"><small>Avg Response Time</small><div class="kpi-val" id="rt-val">138ms</div><div class="kpi-trend good" id="rt-trend">↓ -6ms</div></div><div class="kpi-sparkline-wrap"><canvas id="sp2" width="80" height="30"></canvas></div></div>
+      <div class="kpi-card glass-card" id="kpi-err"><div class="kpi-ico">🚨</div><div class="kpi-body"><small>Error Rate</small><div class="kpi-val" id="err-val">0.6%</div><div class="kpi-trend good" id="err-trend">↓ Healthy</div></div><div class="kpi-sparkline-wrap"><canvas id="sp3" width="80" height="30"></canvas></div></div>
+      <div class="kpi-card glass-card" id="kpi-alerts"><div class="kpi-ico">🔔</div><div class="kpi-body"><small>Active Alerts</small><div class="kpi-val" id="alert-val">2</div><div class="kpi-trend warn" id="alert-trend">⚠ Minor</div></div><div class="kpi-sparkline-wrap"><canvas id="sp4" width="80" height="30"></canvas></div></div>
+      <div class="kpi-card glass-card"><div class="kpi-ico">📦</div><div class="kpi-body"><small>Throughput</small><div class="kpi-val" id="thr-val">4,820 rpm</div><div class="kpi-trend good">↑ Normal</div></div><div class="kpi-sparkline-wrap"><canvas id="sp5" width="80" height="30"></canvas></div></div>
+      <div class="kpi-card glass-card"><div class="kpi-ico">🧠</div><div class="kpi-body"><small>CPU Usage</small><div class="kpi-val" id="cpu-val">34%</div><div class="kpi-trend good" id="cpu-trend">↓ Low</div></div><div class="kpi-sparkline-wrap"><canvas id="sp6" width="80" height="30"></canvas></div></div>
+    </div>
+    <div class="charts-row">
+      <div class="chart-card glass-card"><div class="chart-hdr"><h4>Response Time Percentiles (ms)</h4><div class="legend-row"><span class="ld green"></span><small>P50</small><span class="ld blue"></span><small>P95</small><span class="ld red"></span><small>P99</small></div></div><canvas id="rtChart"></canvas></div>
+      <div class="chart-card glass-card"><div class="chart-hdr"><h4>Error Rate &amp; Warnings</h4><div class="legend-row"><span class="ld red"></span><small>Errors</small><span class="ld orange"></span><small>Warnings</small></div></div><canvas id="errChart"></canvas></div>
+    </div>
+    <div class="charts-row">
+      <div class="chart-card glass-card"><div class="chart-hdr"><h4>Throughput (req/min)</h4><div class="legend-row"><span class="ld cyan"></span><small>Requests</small><span class="ld purple"></span><small>Baseline</small></div></div><canvas id="thrChart"></canvas></div>
+      <div class="chart-card glass-card"><div class="chart-hdr"><h4>Infrastructure – CPU / Memory / Disk</h4><div class="legend-row"><span class="ld green"></span><small>CPU</small><span class="ld blue"></span><small>Mem</small><span class="ld orange"></span><small>Disk</small></div></div><canvas id="infraChart"></canvas></div>
+    </div>
+    <div class="gauges-row">
+      <div class="gauge-card glass-card"><h5>JVM Heap</h5><canvas id="g1" width="150" height="90"></canvas><div class="gauge-val" id="gv1">62%</div></div>
+      <div class="gauge-card glass-card"><h5>DB Connections</h5><canvas id="g2" width="150" height="90"></canvas><div class="gauge-val" id="gv2">45%</div></div>
+      <div class="gauge-card glass-card"><h5>Thread Pool</h5><canvas id="g3" width="150" height="90"></canvas><div class="gauge-val" id="gv3">78%</div></div>
+      <div class="gauge-card glass-card"><h5>Cache Hit Rate</h5><canvas id="g4" width="150" height="90"></canvas><div class="gauge-val" id="gv4">91%</div></div>
+      <div class="gauge-card glass-card"><h5>Network Latency</h5><canvas id="g5" width="150" height="90"></canvas><div class="gauge-val" id="gv5">18ms</div></div>
+    </div>
+    <div class="dash-bottom">
+      <div class="alerts-panel glass-card">
+        <div class="chart-hdr"><h4>🔴 Live Alert Feed</h4><button class="clear-btn" id="clearAlerts">Clear All</button></div>
+        <div class="alert-feed" id="alertFeed"></div>
+      </div>
+      <div class="app-map glass-card">
+        <div class="chart-hdr"><h4>📡 Application Health Map</h4></div>
+        <div class="app-nodes" id="appNodes"></div>
+      </div>
+      <div class="chart-card glass-card" style="flex:1;min-width:0">
+        <div class="chart-hdr"><h4>📊 Incident Categories</h4></div>
+        <canvas id="donutChart"></canvas>
+      </div>
+    </div>
+    <div class="charts-row" style="margin-top:1.5rem">
+      <div class="chart-card glass-card" style="flex:1"><div class="chart-hdr"><h4>📉 MTTA Improvement (minutes)</h4></div><canvas id="mttaChart"></canvas></div>
+      <div class="chart-card glass-card" style="flex:1"><div class="chart-hdr"><h4>🛡 Test Coverage Over Time (%)</h4></div><canvas id="coverageChart"></canvas></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── EMOJI REACTIONS ── -->
+<section id="reactions">
+  <div class="container">
+    <div class="sec-label">SHOW SOME LOVE</div>
+    <h2 class="sec-title">Your <span class="gradient-text">Reactions</span></h2>
+    <p class="sec-sub">Click any emoji to react — reactions are counted live!</p>
+    <div class="reaction-board glass-card">
+      <div class="reaction-row" id="reactionRow">
+        <div class="reaction-item"><button class="reaction-btn" data-key="fire">🔥</button><span class="reaction-count" id="cnt-fire">0</span><small>Fire</small></div>
+        <div class="reaction-item"><button class="reaction-btn" data-key="clap">👏</button><span class="reaction-count" id="cnt-clap">0</span><small>Impressive</small></div>
+        <div class="reaction-item"><button class="reaction-btn" data-key="rocket">🚀</button><span class="reaction-count" id="cnt-rocket">0</span><small>Rocket</small></div>
+        <div class="reaction-item"><button class="reaction-btn" data-key="idea">💡</button><span class="reaction-count" id="cnt-idea">0</span><small>Inspiring</small></div>
+        <div class="reaction-item"><button class="reaction-btn" data-key="love">❤️</button><span class="reaction-count" id="cnt-love">0</span><small>Love it</small></div>
+        <div class="reaction-item"><button class="reaction-btn" data-key="target">🎯</button><span class="reaction-count" id="cnt-target">0</span><small>On Point</small></div>
+        <div class="reaction-item"><button class="reaction-btn" data-key="star">⭐</button><span class="reaction-count" id="cnt-star">0</span><small>Star</small></div>
+        <div class="reaction-item"><button class="reaction-btn" data-key="hire">🤝</button><span class="reaction-count" id="cnt-hire">0</span><small>Would Hire</small></div>
+      </div>
+      <div class="reaction-total">Total reactions: <span id="totalReactions">0</span><span class="reaction-thanks hidden" id="reactionThanks">Thanks for reacting! 🎉</span></div>
+    </div>
+    <div id="emojiBurst" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- ── FEEDBACK ── -->
+<section id="feedback">
+  <div class="container">
+    <div class="sec-label">COMMUNITY</div>
+    <h2 class="sec-title">Leave <span class="gradient-text">Feedback</span></h2>
+    <p class="sec-sub">Your thoughts help me grow — leave a comment, tip, or compliment!</p>
+    <div class="feedback-wrap">
+      <form class="feedback-form glass-card" id="feedbackForm">
+        <div class="fb-form-row">
+          <input type="text" id="fbName" placeholder="Your Name" maxlength="50"/>
+          <select id="fbRole">
+            <option value="">Your Role (optional)</option>
+            <option>Recruiter</option><option>Engineer</option>
+            <option>Manager</option><option>Student</option><option>Other</option>
+          </select>
+        </div>
+        <textarea id="fbText" rows="4" placeholder="Write your feedback, comment, or message…" maxlength="400"></textarea>
+        <div class="fb-footer">
+          <span class="fb-char-count"><span id="fbCharLeft">400</span> chars left</span>
+          <button type="submit" class="btn-primary">Post Feedback 💬</button>
+        </div>
+      </form>
+      <div class="feedback-wall" id="feedbackWall">
+        <div class="fb-card glass-card seed">
+          <div class="fb-card-top"><div class="fb-avatar">PR</div><div><strong>Priya R.</strong><span class="fb-role-tag">Recruiter</span></div><span class="fb-time">3 days ago</span></div>
+          <p>The live APM dashboard is mind-blowing! Real proof of expertise. Would love to connect.</p>
+          <div class="fb-likes"><button class="fb-like-btn" data-id="s1">👍 <span>6</span></button></div>
+        </div>
+        <div class="fb-card glass-card seed">
+          <div class="fb-card-top"><div class="fb-avatar">AK</div><div><strong>Arjun K.</strong><span class="fb-role-tag">Engineer</span></div><span class="fb-time">5 days ago</span></div>
+          <p>The incident injection simulation is brilliant — shows deep understanding of production monitoring!</p>
+          <div class="fb-likes"><button class="fb-like-btn" data-id="s2">👍 <span>9</span></button></div>
+        </div>
+        <div class="fb-card glass-card seed">
+          <div class="fb-card-top"><div class="fb-avatar">SM</div><div><strong>Sanjay M.</strong><span class="fb-role-tag">Manager</span></div><span class="fb-time">1 week ago</span></div>
+          <p>Impressive career trajectory from QA to APM engineering. The metrics speak for themselves!</p>
+          <div class="fb-likes"><button class="fb-like-btn" data-id="s3">👍 <span>4</span></button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="container">
+    <div class="sec-label">REACH OUT</div>
+    <h2 class="sec-title">Let's <span class="gradient-text">Connect</span></h2>
+    <div class="contact-grid">
+      <div class="contact-info glass-card reveal">
+        <h3>Contact Information</h3>
+        <div class="ci-item"><div class="ci-icon">📞</div><div><strong>Phone</strong><br>+91 7989419983</div></div>
+        <div class="ci-item"><div class="ci-icon">✉️</div><div><strong>Email</strong><br>vahob.monitor@gmail.com</div></div>
+        <div class="ci-item"><div class="ci-icon">🔗</div><div><strong>LinkedIn</strong><br><a href="http://www.linkedin.com/in/vahobsalivemula" target="_blank" class="ad-link">vahobsalivemula</a></div></div>
+        <div class="ci-item"><div class="ci-icon">📍</div><div><strong>Location</strong><br>Bangalore / India</div></div>
+        <div class="ci-item"><div class="ci-icon">🏢</div><div><strong>Currently At</strong><br>Tata Consultancy Services</div></div>
+      </div>
+      <form class="contact-form glass-card reveal" id="contactForm">
+        <h3>Send a Message</h3>
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required/>
+          <input type="email" placeholder="Your Email" required/>
+        </div>
+        <input type="text" placeholder="Subject" required style="width:100%"/>
+        <textarea rows="5" placeholder="Your message…" required></textarea>
+        <button type="submit" class="btn-primary">Send Message ✈️</button>
+        <div class="form-ok hidden" id="formOk">✅ Message sent! I'll get back to you soon.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">VS<span class="dot">.</span></div>
+    <p>© 2025 Vahob Salivemula · System Engineer · TCS Bangalore</p>
+    <div class="footer-links">
+      <a href="mailto:vahob.monitor@gmail.com">Email</a>
+      <a href="http://www.linkedin.com/in/vahobsalivemula" target="_blank">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script src="dashboard.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
